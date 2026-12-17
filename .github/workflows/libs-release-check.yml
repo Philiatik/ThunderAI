@@ -16,6 +16,7 @@ jobs:
   # (like list.js, from GitHub) are not checked. The optional name and changelog fields of the entries
   # give the PR title (the package name without one) and the change log link (none without one).
   libs:
+    if: github.repository == 'Philiatik/ThunderAI'
     runs-on: ubuntu-latest
     outputs:
       packages: ${{ steps.read.outputs.packages }}
